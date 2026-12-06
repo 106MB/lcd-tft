@@ -1,6 +1,5 @@
 #include "spi.h"
 #include "gpio.h"
-#include <inttypes.h>
 
 static inline void spin(volatile uint32_t count) {
 	while (count--) asm("nop");
