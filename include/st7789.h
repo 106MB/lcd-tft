@@ -7,7 +7,15 @@
 #define ST7789_WIDTH 240
 
 // ST7789 Commands
-#define ST7789_SWRESET 0x01 // Software Reset
+#define ST7789_SWRESET 	0x01 // Software Reset
+#define ST7789_SLPOUT 	0x11 // Sleep out
+#define ST7789_NORON	0x13 // Partial Mode off
+#define ST7789_INVON	0x21 // Color Inversion On
+#define ST7789_DISPON	0x29 // Display On
+#define ST7789_CASET	0x2A // Column Address Set
+#define ST7789_RASET	0x2B // Row Address Set
+#define st7789_RAMWR	0x2C // Write to RAM
+#define ST7789_COLMOD	0x3A // Color Mode
 
 // RGB565 16-bit colors
 #define black 	0x0000
@@ -33,7 +41,7 @@
    @param size
    Size of array
 */
-void st7789_send_data(uint8_t *data, size_t size)
+void st7789_send_data(uint8_t *data, size_t size);
 
 
 /*
@@ -43,7 +51,7 @@ void st7789_send_data(uint8_t *data, size_t size)
    @param frame
    8-bit data frame
 */
-void st7789_send_frame(uint8_t frame)
+void st7789_send_frame(uint8_t frame);
 
 /*
    @brief
@@ -52,7 +60,7 @@ void st7789_send_frame(uint8_t frame)
    @param command
    8-bit command defined in ST7789 datasheet
 */
-void st7789_send_command(uint8_t command)
+void st7789_send_command(uint8_t command);
 
 /* 
    @brief
