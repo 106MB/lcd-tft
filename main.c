@@ -1,5 +1,7 @@
 #include "gpio.h"
 #include "usart.h"
+#include "spi.h"
+#include "st7789.h"
 #include <stdio.h>
 #include <inttypes.h>
 
@@ -33,6 +35,12 @@ int main(void) {
 
 	// Set GPIOB_14 to output mode
 	gpio_set_mode(GPIOB, GPIO_MODER_MODER14, GPIO_MODER_MODE14_0);
+
+	// Initialize SPI
+	spi_init();
+	
+	// Initialize ST7789
+	st7789_init();
 
 	uint32_t timer = 0, period = 1000;
 	for(;;) {

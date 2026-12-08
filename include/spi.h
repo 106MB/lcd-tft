@@ -2,6 +2,7 @@
 #define SPI_H
 
 #include "stm32f429xx.h"
+#include "stddef.h"
 
 /** @brief
   	Transmit serial data in 8-bit packets

@@ -2,6 +2,7 @@
 #define ST7789_H
 
 #include "stm32f429xx.h"
+#include "stddef.h"
 
 #define ST7789_HEIGHT 240
 #define ST7789_WIDTH 240
@@ -14,7 +15,7 @@
 #define ST7789_DISPON	0x29 // Display On
 #define ST7789_CASET	0x2A // Column Address Set
 #define ST7789_RASET	0x2B // Row Address Set
-#define st7789_RAMWR	0x2C // Write to RAM
+#define ST7789_RAMWR	0x2C // Write to RAM
 #define ST7789_COLMOD	0x3A // Color Mode
 
 // RGB565 16-bit colors
@@ -26,10 +27,34 @@
 #define yellow 	0xFFE0
 #define cyan 	0x07FF
 #define magenta 0xF81F
-#define gray 	0xF81F
+#define gray 	0x8410
 #define orange 	0xFD20
 
+/*
+   @brief
+   Fill screen with one color
 
+   @param color
+   16-bit RGB565 color
+*/
+void st7789_fill_color(uint16_t color);
+
+/*
+   @brief
+   Set the Address window of target LCD using the RASET and CASET commands
+   Write the values to memory using RAMWR command
+
+   @param x0
+   	Column Start Value
+   @param y0
+   	Row Start Value
+   @param x1
+   	Column End Value
+   @param y1
+   	Row End Value
+
+*/
+void st7789_set_address_window(uint16_t x0, uint16_t y0, uint16_t x1, uint16_t y1);
 
 /*
    @brief
@@ -66,5 +91,5 @@ void st7789_send_command(uint8_t command);
    @brief
    Initialize the ST7789 IC
 */
-void init_st7789(void);
+void st7789_init(void);
 #endif // ST7789_H

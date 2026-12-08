@@ -4,7 +4,7 @@ CFLAGS  ?=  -W -Wall -Wextra -Werror -Wundef -Wshadow -Wdouble-promotion \
             -I. -Iinclude -Icmsis_core/CMSIS/Core/Include -Icmsis_f4/Include \
             -mcpu=cortex-m4 -mthumb -mfloat-abi=hard -mfpu=fpv4-sp-d16 $(EXTRA_CFLAGS)
 LDFLAGS ?= -Tlink.ld -nostartfiles -nostdlib --specs nano.specs -lc -lgcc -Wl,--gc-sections -Wl,-Map=$@.map
-SOURCES = main.c src/gpio.c src/usart.c syscalls.c
+SOURCES = main.c src/gpio.c src/usart.c src/spi.c src/st7789.c syscalls.c
 SOURCES += cmsis_f4/Source/Templates/gcc/startup_stm32f429xx.s # ST startup file. Compiler-dependent!
 
 ifeq ($(OS),Windows_NT)
@@ -15,7 +15,7 @@ endif
 
 build: firmware.bin
 
-firmware.elf: cmsis_core cmsis_f4 include/gpio.h include/usart.h link.ld Makefile $(SOURCES) 
+firmware.elf: cmsis_core cmsis_f4 include/gpio.h include/usart.h include/spi.h include/st7789.h link.ld Makefile $(SOURCES) 
 	arm-none-eabi-gcc $(SOURCES) $(CFLAGS) $(CFLAGS_EXTRA) $(LDFLAGS) -o $@
 
 firmware.bin: firmware.elf

@@ -1,0 +1,736 @@
+Archive member included to satisfy reference by file (symbol)
+
+/usr/lib/gcc/arm-none-eabi/16.2.0/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(libc_a-init.o)
+                              /tmp/ccXovNbn.o (__libc_init_array)
+
+Merging object attributes
+
+
+Discarded input sections
+
+ .group         0x00000000        0xc /tmp/cc0XIMNJ.o
+ .group         0x00000000        0xc /tmp/cc0XIMNJ.o
+ .group         0x00000000        0xc /tmp/cc0XIMNJ.o
+ .group         0x00000000        0xc /tmp/cc0XIMNJ.o
+ .group         0x00000000        0xc /tmp/cc0XIMNJ.o
+ .group         0x00000000        0xc /tmp/cc0XIMNJ.o
+ .group         0x00000000        0xc /tmp/cc0XIMNJ.o
+ .group         0x00000000        0xc /tmp/cc0XIMNJ.o
+ .group         0x00000000        0xc /tmp/cc0XIMNJ.o
+ .group         0x00000000        0xc /tmp/cc0XIMNJ.o
+ .group         0x00000000        0xc /tmp/cc0XIMNJ.o
+ .group         0x00000000        0xc /tmp/cc0XIMNJ.o
+ .group         0x00000000        0xc /tmp/cc0XIMNJ.o
+ .group         0x00000000        0xc /tmp/cc0XIMNJ.o
+ .group         0x00000000        0xc /tmp/cc0XIMNJ.o
+ .group         0x00000000        0xc /tmp/cc0XIMNJ.o
+ .group         0x00000000        0xc /tmp/cc0XIMNJ.o
+ .group         0x00000000        0xc /tmp/cc0XIMNJ.o
+ .group         0x00000000        0xc /tmp/cc0XIMNJ.o
+ .group         0x00000000        0xc /tmp/cc0XIMNJ.o
+ .group         0x00000000        0xc /tmp/cc0XIMNJ.o
+ .group         0x00000000        0xc /tmp/cc0XIMNJ.o
+ .group         0x00000000        0xc /tmp/cc0XIMNJ.o
+ .group         0x00000000        0xc /tmp/cc0XIMNJ.o
+ .group         0x00000000        0xc /tmp/cc0XIMNJ.o
+ .group         0x00000000        0xc /tmp/cc0XIMNJ.o
+ .group         0x00000000        0xc /tmp/cc0XIMNJ.o
+ .group         0x00000000        0xc /tmp/cc0XIMNJ.o
+ .group         0x00000000        0xc /tmp/cc0XIMNJ.o
+ .group         0x00000000        0xc /tmp/cc0XIMNJ.o
+ .group         0x00000000        0xc /tmp/cc0XIMNJ.o
+ .group         0x00000000        0xc /tmp/cc0XIMNJ.o
+ .group         0x00000000        0xc /tmp/cc0XIMNJ.o
+ .group         0x00000000        0xc /tmp/cc0XIMNJ.o
+ .group         0x00000000        0xc /tmp/cc0XIMNJ.o
+ .group         0x00000000        0xc /tmp/cc0XIMNJ.o
+ .group         0x00000000        0xc /tmp/cc0XIMNJ.o
+ .group         0x00000000        0xc /tmp/cc0XIMNJ.o
+ .text          0x00000000        0x0 /tmp/cc0XIMNJ.o
+ .data          0x00000000        0x0 /tmp/cc0XIMNJ.o
+ .bss           0x00000000        0x0 /tmp/cc0XIMNJ.o
+ .group         0x00000000        0xc /tmp/ccQqxoq7.o
+ .group         0x00000000        0xc /tmp/ccQqxoq7.o
+ .group         0x00000000        0xc /tmp/ccQqxoq7.o
+ .group         0x00000000        0xc /tmp/ccQqxoq7.o
+ .group         0x00000000        0xc /tmp/ccQqxoq7.o
+ .group         0x00000000        0xc /tmp/ccQqxoq7.o
+ .group         0x00000000        0xc /tmp/ccQqxoq7.o
+ .group         0x00000000        0xc /tmp/ccQqxoq7.o
+ .group         0x00000000        0xc /tmp/ccQqxoq7.o
+ .group         0x00000000        0xc /tmp/ccQqxoq7.o
+ .group         0x00000000        0xc /tmp/ccQqxoq7.o
+ .group         0x00000000        0xc /tmp/ccQqxoq7.o
+ .group         0x00000000        0xc /tmp/ccQqxoq7.o
+ .group         0x00000000        0xc /tmp/ccQqxoq7.o
+ .group         0x00000000        0xc /tmp/ccQqxoq7.o
+ .text          0x00000000        0x0 /tmp/ccQqxoq7.o
+ .data          0x00000000        0x0 /tmp/ccQqxoq7.o
+ .bss           0x00000000        0x0 /tmp/ccQqxoq7.o
+ .text.gpio_set_afh
+                0x00000000       0x10 /tmp/ccQqxoq7.o
+ .text.gpio_set_pupd
+                0x00000000       0x10 /tmp/ccQqxoq7.o
+ .text.gpio_set_otype
+                0x00000000       0x10 /tmp/ccQqxoq7.o
+ .debug_macro   0x00000000      0xaf0 /tmp/ccQqxoq7.o
+ .debug_macro   0x00000000       0x28 /tmp/ccQqxoq7.o
+ .debug_macro   0x00000000       0x22 /tmp/ccQqxoq7.o
+ .debug_macro   0x00000000       0x8e /tmp/ccQqxoq7.o
+ .debug_macro   0x00000000       0x51 /tmp/ccQqxoq7.o
+ .debug_macro   0x00000000      0x103 /tmp/ccQqxoq7.o
+ .debug_macro   0x00000000       0x6a /tmp/ccQqxoq7.o
+ .debug_macro   0x00000000      0x1df /tmp/ccQqxoq7.o
+ .debug_macro   0x00000000       0x1c /tmp/ccQqxoq7.o
+ .debug_macro   0x00000000       0x22 /tmp/ccQqxoq7.o
+ .debug_macro   0x00000000       0xfb /tmp/ccQqxoq7.o
+ .debug_macro   0x00000000     0x1011 /tmp/ccQqxoq7.o
+ .debug_macro   0x00000000      0x11f /tmp/ccQqxoq7.o
+ .debug_macro   0x00000000    0x17fc0 /tmp/ccQqxoq7.o
+ .debug_macro   0x00000000       0x10 /tmp/ccQqxoq7.o
+ .group         0x00000000        0xc /tmp/ccuZ5PXq.o
+ .group         0x00000000        0xc /tmp/ccuZ5PXq.o
+ .group         0x00000000        0xc /tmp/ccuZ5PXq.o
+ .group         0x00000000        0xc /tmp/ccuZ5PXq.o
+ .group         0x00000000        0xc /tmp/ccuZ5PXq.o
+ .group         0x00000000        0xc /tmp/ccuZ5PXq.o
+ .group         0x00000000        0xc /tmp/ccuZ5PXq.o
+ .group         0x00000000        0xc /tmp/ccuZ5PXq.o
+ .group         0x00000000        0xc /tmp/ccuZ5PXq.o
+ .group         0x00000000        0xc /tmp/ccuZ5PXq.o
+ .group         0x00000000        0xc /tmp/ccuZ5PXq.o
+ .group         0x00000000        0xc /tmp/ccuZ5PXq.o
+ .group         0x00000000        0xc /tmp/ccuZ5PXq.o
+ .group         0x00000000        0xc /tmp/ccuZ5PXq.o
+ .group         0x00000000        0xc /tmp/ccuZ5PXq.o
+ .text          0x00000000        0x0 /tmp/ccuZ5PXq.o
+ .data          0x00000000        0x0 /tmp/ccuZ5PXq.o
+ .bss           0x00000000        0x0 /tmp/ccuZ5PXq.o
+ .text.usart_init
+                0x00000000       0x20 /tmp/ccuZ5PXq.o
+ .text.usart_write_byte
+                0x00000000       0x18 /tmp/ccuZ5PXq.o
+ .text.usart_write_buf
+                0x00000000       0x16 /tmp/ccuZ5PXq.o
+ .debug_info    0x00000000      0x221 /tmp/ccuZ5PXq.o
+ .debug_abbrev  0x00000000      0x12a /tmp/ccuZ5PXq.o
+ .debug_loclists
+                0x00000000       0x4f /tmp/ccuZ5PXq.o
+ .debug_aranges
+                0x00000000       0x30 /tmp/ccuZ5PXq.o
+ .debug_rnglists
+                0x00000000       0x1f /tmp/ccuZ5PXq.o
+ .debug_macro   0x00000000       0xd8 /tmp/ccuZ5PXq.o
+ .debug_macro   0x00000000      0xaf0 /tmp/ccuZ5PXq.o
+ .debug_macro   0x00000000       0x28 /tmp/ccuZ5PXq.o
+ .debug_macro   0x00000000       0x22 /tmp/ccuZ5PXq.o
+ .debug_macro   0x00000000       0x8e /tmp/ccuZ5PXq.o
+ .debug_macro   0x00000000       0x51 /tmp/ccuZ5PXq.o
+ .debug_macro   0x00000000      0x103 /tmp/ccuZ5PXq.o
+ .debug_macro   0x00000000       0x6a /tmp/ccuZ5PXq.o
+ .debug_macro   0x00000000      0x1df /tmp/ccuZ5PXq.o
+ .debug_macro   0x00000000       0x1c /tmp/ccuZ5PXq.o
+ .debug_macro   0x00000000       0x22 /tmp/ccuZ5PXq.o
+ .debug_macro   0x00000000       0xfb /tmp/ccuZ5PXq.o
+ .debug_macro   0x00000000     0x1011 /tmp/ccuZ5PXq.o
+ .debug_macro   0x00000000      0x11f /tmp/ccuZ5PXq.o
+ .debug_macro   0x00000000    0x17fc0 /tmp/ccuZ5PXq.o
+ .debug_macro   0x00000000      0x1a5 /tmp/ccuZ5PXq.o
+ .debug_line    0x00000000      0x290 /tmp/ccuZ5PXq.o
+ .debug_str     0x00000000    0x933f5 /tmp/ccuZ5PXq.o
+ .comment       0x00000000       0x1f /tmp/ccuZ5PXq.o
+ .debug_frame   0x00000000       0x4c /tmp/ccuZ5PXq.o
+ .ARM.attributes
+                0x00000000       0x34 /tmp/ccuZ5PXq.o
+ .group         0x00000000        0xc /tmp/ccZpl5qq.o
+ .group         0x00000000        0xc /tmp/ccZpl5qq.o
+ .group         0x00000000        0xc /tmp/ccZpl5qq.o
+ .group         0x00000000        0xc /tmp/ccZpl5qq.o
+ .group         0x00000000        0xc /tmp/ccZpl5qq.o
+ .group         0x00000000        0xc /tmp/ccZpl5qq.o
+ .group         0x00000000        0xc /tmp/ccZpl5qq.o
+ .group         0x00000000        0xc /tmp/ccZpl5qq.o
+ .group         0x00000000        0xc /tmp/ccZpl5qq.o
+ .group         0x00000000        0xc /tmp/ccZpl5qq.o
+ .group         0x00000000        0xc /tmp/ccZpl5qq.o
+ .group         0x00000000        0xc /tmp/ccZpl5qq.o
+ .group         0x00000000        0xc /tmp/ccZpl5qq.o
+ .group         0x00000000        0xc /tmp/ccZpl5qq.o
+ .group         0x00000000        0xc /tmp/ccZpl5qq.o
+ .group         0x00000000        0xc /tmp/ccZpl5qq.o
+ .text          0x00000000        0x0 /tmp/ccZpl5qq.o
+ .data          0x00000000        0x0 /tmp/ccZpl5qq.o
+ .bss           0x00000000        0x0 /tmp/ccZpl5qq.o
+ .debug_macro   0x00000000      0xaf0 /tmp/ccZpl5qq.o
+ .debug_macro   0x00000000       0x28 /tmp/ccZpl5qq.o
+ .debug_macro   0x00000000       0x22 /tmp/ccZpl5qq.o
+ .debug_macro   0x00000000       0x8e /tmp/ccZpl5qq.o
+ .debug_macro   0x00000000       0x51 /tmp/ccZpl5qq.o
+ .debug_macro   0x00000000      0x103 /tmp/ccZpl5qq.o
+ .debug_macro   0x00000000       0x6a /tmp/ccZpl5qq.o
+ .debug_macro   0x00000000      0x1df /tmp/ccZpl5qq.o
+ .debug_macro   0x00000000       0x1c /tmp/ccZpl5qq.o
+ .debug_macro   0x00000000       0x22 /tmp/ccZpl5qq.o
+ .debug_macro   0x00000000       0xfb /tmp/ccZpl5qq.o
+ .debug_macro   0x00000000     0x1011 /tmp/ccZpl5qq.o
+ .debug_macro   0x00000000      0x11f /tmp/ccZpl5qq.o
+ .debug_macro   0x00000000    0x17fc0 /tmp/ccZpl5qq.o
+ .debug_macro   0x00000000      0x1a5 /tmp/ccZpl5qq.o
+ .debug_macro   0x00000000       0x10 /tmp/ccZpl5qq.o
+ .group         0x00000000        0xc /tmp/cc7MXadU.o
+ .group         0x00000000        0xc /tmp/cc7MXadU.o
+ .group         0x00000000        0xc /tmp/cc7MXadU.o
+ .group         0x00000000        0xc /tmp/cc7MXadU.o
+ .group         0x00000000        0xc /tmp/cc7MXadU.o
+ .group         0x00000000        0xc /tmp/cc7MXadU.o
+ .group         0x00000000        0xc /tmp/cc7MXadU.o
+ .group         0x00000000        0xc /tmp/cc7MXadU.o
+ .group         0x00000000        0xc /tmp/cc7MXadU.o
+ .group         0x00000000        0xc /tmp/cc7MXadU.o
+ .group         0x00000000        0xc /tmp/cc7MXadU.o
+ .group         0x00000000        0xc /tmp/cc7MXadU.o
+ .group         0x00000000        0xc /tmp/cc7MXadU.o
+ .group         0x00000000        0xc /tmp/cc7MXadU.o
+ .group         0x00000000        0xc /tmp/cc7MXadU.o
+ .group         0x00000000        0xc /tmp/cc7MXadU.o
+ .group         0x00000000        0xc /tmp/cc7MXadU.o
+ .text          0x00000000        0x0 /tmp/cc7MXadU.o
+ .data          0x00000000        0x0 /tmp/cc7MXadU.o
+ .bss           0x00000000        0x0 /tmp/cc7MXadU.o
+ .debug_macro   0x00000000      0xaf0 /tmp/cc7MXadU.o
+ .debug_macro   0x00000000       0x28 /tmp/cc7MXadU.o
+ .debug_macro   0x00000000       0x22 /tmp/cc7MXadU.o
+ .debug_macro   0x00000000       0x8e /tmp/cc7MXadU.o
+ .debug_macro   0x00000000       0x51 /tmp/cc7MXadU.o
+ .debug_macro   0x00000000      0x103 /tmp/cc7MXadU.o
+ .debug_macro   0x00000000       0x6a /tmp/cc7MXadU.o
+ .debug_macro   0x00000000      0x1df /tmp/cc7MXadU.o
+ .debug_macro   0x00000000       0x1c /tmp/cc7MXadU.o
+ .debug_macro   0x00000000       0x22 /tmp/cc7MXadU.o
+ .debug_macro   0x00000000       0xfb /tmp/cc7MXadU.o
+ .debug_macro   0x00000000     0x1011 /tmp/cc7MXadU.o
+ .debug_macro   0x00000000      0x11f /tmp/cc7MXadU.o
+ .debug_macro   0x00000000    0x17fc0 /tmp/cc7MXadU.o
+ .debug_macro   0x00000000      0x1a5 /tmp/cc7MXadU.o
+ .debug_macro   0x00000000       0x10 /tmp/cc7MXadU.o
+ .debug_macro   0x00000000       0x82 /tmp/cc7MXadU.o
+ .group         0x00000000        0xc /tmp/cckYL66Q.o
+ .group         0x00000000        0xc /tmp/cckYL66Q.o
+ .group         0x00000000        0xc /tmp/cckYL66Q.o
+ .group         0x00000000        0xc /tmp/cckYL66Q.o
+ .group         0x00000000        0xc /tmp/cckYL66Q.o
+ .group         0x00000000        0xc /tmp/cckYL66Q.o
+ .group         0x00000000        0xc /tmp/cckYL66Q.o
+ .group         0x00000000        0xc /tmp/cckYL66Q.o
+ .group         0x00000000        0xc /tmp/cckYL66Q.o
+ .group         0x00000000        0xc /tmp/cckYL66Q.o
+ .group         0x00000000        0xc /tmp/cckYL66Q.o
+ .group         0x00000000        0xc /tmp/cckYL66Q.o
+ .group         0x00000000        0xc /tmp/cckYL66Q.o
+ .group         0x00000000        0xc /tmp/cckYL66Q.o
+ .group         0x00000000        0xc /tmp/cckYL66Q.o
+ .group         0x00000000        0xc /tmp/cckYL66Q.o
+ .group         0x00000000        0xc /tmp/cckYL66Q.o
+ .group         0x00000000        0xc /tmp/cckYL66Q.o
+ .group         0x00000000        0xc /tmp/cckYL66Q.o
+ .group         0x00000000        0xc /tmp/cckYL66Q.o
+ .group         0x00000000        0xc /tmp/cckYL66Q.o
+ .group         0x00000000        0xc /tmp/cckYL66Q.o
+ .group         0x00000000        0xc /tmp/cckYL66Q.o
+ .group         0x00000000        0xc /tmp/cckYL66Q.o
+ .group         0x00000000        0xc /tmp/cckYL66Q.o
+ .group         0x00000000        0xc /tmp/cckYL66Q.o
+ .group         0x00000000        0xc /tmp/cckYL66Q.o
+ .group         0x00000000        0xc /tmp/cckYL66Q.o
+ .group         0x00000000        0xc /tmp/cckYL66Q.o
+ .group         0x00000000        0xc /tmp/cckYL66Q.o
+ .group         0x00000000        0xc /tmp/cckYL66Q.o
+ .group         0x00000000        0xc /tmp/cckYL66Q.o
+ .group         0x00000000        0xc /tmp/cckYL66Q.o
+ .group         0x00000000        0xc /tmp/cckYL66Q.o
+ .group         0x00000000        0xc /tmp/cckYL66Q.o
+ .group         0x00000000        0xc /tmp/cckYL66Q.o
+ .group         0x00000000        0xc /tmp/cckYL66Q.o
+ .group         0x00000000        0xc /tmp/cckYL66Q.o
+ .group         0x00000000        0xc /tmp/cckYL66Q.o
+ .group         0x00000000        0xc /tmp/cckYL66Q.o
+ .group         0x00000000        0xc /tmp/cckYL66Q.o
+ .group         0x00000000        0xc /tmp/cckYL66Q.o
+ .group         0x00000000        0xc /tmp/cckYL66Q.o
+ .text          0x00000000        0x0 /tmp/cckYL66Q.o
+ .data          0x00000000        0x0 /tmp/cckYL66Q.o
+ .bss           0x00000000        0x0 /tmp/cckYL66Q.o
+ .text._fstat   0x00000000       0x12 /tmp/cckYL66Q.o
+ .text._sbrk    0x00000000       0x1c /tmp/cckYL66Q.o
+ .text._open    0x00000000        0x6 /tmp/cckYL66Q.o
+ .text._close   0x00000000        0x6 /tmp/cckYL66Q.o
+ .text._isatty  0x00000000        0x4 /tmp/cckYL66Q.o
+ .text._lseek   0x00000000        0x4 /tmp/cckYL66Q.o
+ .text._exit    0x00000000        0x4 /tmp/cckYL66Q.o
+ .text._kill    0x00000000        0x2 /tmp/cckYL66Q.o
+ .text._getpid  0x00000000        0x6 /tmp/cckYL66Q.o
+ .text._write   0x00000000       0x18 /tmp/cckYL66Q.o
+ .text._read    0x00000000        0x6 /tmp/cckYL66Q.o
+ .text._link    0x00000000        0x6 /tmp/cckYL66Q.o
+ .text._unlink  0x00000000        0x6 /tmp/cckYL66Q.o
+ .text._stat    0x00000000        0x6 /tmp/cckYL66Q.o
+ .text.mkdir    0x00000000        0x6 /tmp/cckYL66Q.o
+ .bss.heap.0    0x00000000        0x4 /tmp/cckYL66Q.o
+ .debug_macro   0x00000000      0xaf0 /tmp/cckYL66Q.o
+ .debug_macro   0x00000000       0x22 /tmp/cckYL66Q.o
+ .debug_macro   0x00000000       0x2a /tmp/cckYL66Q.o
+ .debug_macro   0x00000000       0x43 /tmp/cckYL66Q.o
+ .debug_macro   0x00000000       0x34 /tmp/cckYL66Q.o
+ .debug_macro   0x00000000      0x1a5 /tmp/cckYL66Q.o
+ .debug_macro   0x00000000      0x364 /tmp/cckYL66Q.o
+ .debug_macro   0x00000000       0x16 /tmp/cckYL66Q.o
+ .debug_macro   0x00000000       0x4a /tmp/cckYL66Q.o
+ .debug_macro   0x00000000       0x34 /tmp/cckYL66Q.o
+ .debug_macro   0x00000000       0x10 /tmp/cckYL66Q.o
+ .debug_macro   0x00000000       0x58 /tmp/cckYL66Q.o
+ .debug_macro   0x00000000       0x8e /tmp/cckYL66Q.o
+ .debug_macro   0x00000000       0x1c /tmp/cckYL66Q.o
+ .debug_macro   0x00000000      0x17e /tmp/cckYL66Q.o
+ .debug_macro   0x00000000       0x3c /tmp/cckYL66Q.o
+ .debug_macro   0x00000000       0x6a /tmp/cckYL66Q.o
+ .debug_macro   0x00000000       0x28 /tmp/cckYL66Q.o
+ .debug_macro   0x00000000      0x103 /tmp/cckYL66Q.o
+ .debug_macro   0x00000000      0x1df /tmp/cckYL66Q.o
+ .debug_macro   0x00000000       0x1c /tmp/cckYL66Q.o
+ .debug_macro   0x00000000       0x22 /tmp/cckYL66Q.o
+ .debug_macro   0x00000000       0xfb /tmp/cckYL66Q.o
+ .debug_macro   0x00000000     0x1011 /tmp/cckYL66Q.o
+ .debug_macro   0x00000000      0x11f /tmp/cckYL66Q.o
+ .debug_macro   0x00000000    0x17fc0 /tmp/cckYL66Q.o
+ .text          0x00000000       0x14 /tmp/ccXovNbn.o
+ .data          0x00000000        0x0 /tmp/ccXovNbn.o
+ .bss           0x00000000        0x0 /tmp/ccXovNbn.o
+ .text          0x00000000        0x0 /usr/lib/gcc/arm-none-eabi/16.2.0/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(libc_a-init.o)
+ .data          0x00000000        0x0 /usr/lib/gcc/arm-none-eabi/16.2.0/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(libc_a-init.o)
+ .bss           0x00000000        0x0 /usr/lib/gcc/arm-none-eabi/16.2.0/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(libc_a-init.o)
+
+Memory Configuration
+
+Name             Origin             Length             Attributes
+flash            0x08000000         0x00200000         xr
+sram             0x20000000         0x00030000         xrw
+*default*        0x00000000         0xffffffff
+
+Linker script and memory map
+
+LOAD /tmp/cc0XIMNJ.o
+LOAD /tmp/ccQqxoq7.o
+LOAD /tmp/ccuZ5PXq.o
+LOAD /tmp/ccZpl5qq.o
+LOAD /tmp/cc7MXadU.o
+LOAD /tmp/cckYL66Q.o
+LOAD /tmp/ccXovNbn.o
+LOAD /usr/lib/gcc/arm-none-eabi/16.2.0/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a
+LOAD /usr/lib/gcc/arm-none-eabi/16.2.0/thumb/v7e-m+fp/hard/libgcc.a
+                0x20030000                        _estack = (ORIGIN (sram) + LENGTH (sram))
+
+.vectors        0x08000000      0x1ac
+ *(.isr_vector)
+ .isr_vector    0x08000000      0x1ac /tmp/ccXovNbn.o
+                0x08000000                g_pfnVectors
+
+.text           0x080001ac      0x408
+ *(.text*)
+ .text.SysTick_Handler
+                0x080001ac       0x10 /tmp/cc0XIMNJ.o
+                0x080001ac                SysTick_Handler
+ .text.SystemInit
+                0x080001bc       0x20 /tmp/cc0XIMNJ.o
+                0x080001bc                SystemInit
+ .text.startup.main
+                0x080001dc       0x70 /tmp/cc0XIMNJ.o
+                0x080001dc                main
+ .text.gpio_write
+                0x0800024c        0xc /tmp/ccQqxoq7.o
+                0x0800024c                gpio_write
+ .text.gpio_set_mode
+                0x08000258       0x10 /tmp/ccQqxoq7.o
+                0x08000258                gpio_set_mode
+ .text.gpio_set_afl
+                0x08000268       0x10 /tmp/ccQqxoq7.o
+                0x08000268                gpio_set_afl
+ .text.spin.constprop.0
+                0x08000278        0xe /tmp/ccZpl5qq.o
+ *fill*         0x08000286        0x2 
+ .text.spi_transmit_data
+                0x08000288       0x58 /tmp/ccZpl5qq.o
+                0x08000288                spi_transmit_data
+ .text.spi_init
+                0x080002e0       0xb8 /tmp/ccZpl5qq.o
+                0x080002e0                spi_init
+ .text.spin     0x08000398       0x14 /tmp/cc7MXadU.o
+ .text.st7789_send_data
+                0x080003ac       0x10 /tmp/cc7MXadU.o
+                0x080003ac                st7789_send_data
+ .text.st7789_send_frame
+                0x080003bc       0x20 /tmp/cc7MXadU.o
+                0x080003bc                st7789_send_frame
+ .text.st7789_send_command
+                0x080003dc       0x20 /tmp/cc7MXadU.o
+                0x080003dc                st7789_send_command
+ .text.st7789_set_address_window
+                0x080003fc       0x4a /tmp/cc7MXadU.o
+                0x080003fc                st7789_set_address_window
+ .text.st7789_fill_color
+                0x08000446       0x2e /tmp/cc7MXadU.o
+                0x08000446                st7789_fill_color
+ .text.st7789_init
+                0x08000474       0xa0 /tmp/cc7MXadU.o
+                0x08000474                st7789_init
+ .text._init    0x08000514        0x2 /tmp/cckYL66Q.o
+                0x08000514                _init
+ *fill*         0x08000516        0x2 
+ .text.Reset_Handler
+                0x08000518       0x50 /tmp/ccXovNbn.o
+                0x08000518                Reset_Handler
+ .text.Default_Handler
+                0x08000568        0x2 /tmp/ccXovNbn.o
+                0x08000568                RTC_Alarm_IRQHandler
+                0x08000568                HASH_RNG_IRQHandler
+                0x08000568                EXTI2_IRQHandler
+                0x08000568                TIM8_CC_IRQHandler
+                0x08000568                DebugMon_Handler
+                0x08000568                UART8_IRQHandler
+                0x08000568                SPI4_IRQHandler
+                0x08000568                TIM1_CC_IRQHandler
+                0x08000568                DMA2_Stream5_IRQHandler
+                0x08000568                HardFault_Handler
+                0x08000568                DMA1_Stream5_IRQHandler
+                0x08000568                PVD_IRQHandler
+                0x08000568                SDIO_IRQHandler
+                0x08000568                TAMP_STAMP_IRQHandler
+                0x08000568                PendSV_Handler
+                0x08000568                NMI_Handler
+                0x08000568                CAN2_RX1_IRQHandler
+                0x08000568                EXTI3_IRQHandler
+                0x08000568                TIM8_TRG_COM_TIM14_IRQHandler
+                0x08000568                TIM1_UP_TIM10_IRQHandler
+                0x08000568                TIM8_UP_TIM13_IRQHandler
+                0x08000568                I2C3_ER_IRQHandler
+                0x08000568                EXTI0_IRQHandler
+                0x08000568                I2C2_EV_IRQHandler
+                0x08000568                DMA1_Stream2_IRQHandler
+                0x08000568                CAN1_RX0_IRQHandler
+                0x08000568                FPU_IRQHandler
+                0x08000568                OTG_HS_WKUP_IRQHandler
+                0x08000568                UsageFault_Handler
+                0x08000568                LTDC_ER_IRQHandler
+                0x08000568                CAN2_SCE_IRQHandler
+                0x08000568                DMA2_Stream2_IRQHandler
+                0x08000568                SPI1_IRQHandler
+                0x08000568                TIM6_DAC_IRQHandler
+                0x08000568                TIM1_BRK_TIM9_IRQHandler
+                0x08000568                DCMI_IRQHandler
+                0x08000568                CAN2_RX0_IRQHandler
+                0x08000568                DMA2_Stream3_IRQHandler
+                0x08000568                USART6_IRQHandler
+                0x08000568                USART3_IRQHandler
+                0x08000568                CAN1_RX1_IRQHandler
+                0x08000568                UART5_IRQHandler
+                0x08000568                DMA2_Stream0_IRQHandler
+                0x08000568                TIM4_IRQHandler
+                0x08000568                I2C1_EV_IRQHandler
+                0x08000568                DMA1_Stream6_IRQHandler
+                0x08000568                DMA1_Stream1_IRQHandler
+                0x08000568                UART4_IRQHandler
+                0x08000568                TIM3_IRQHandler
+                0x08000568                RCC_IRQHandler
+                0x08000568                TIM8_BRK_TIM12_IRQHandler
+                0x08000568                Default_Handler
+                0x08000568                EXTI15_10_IRQHandler
+                0x08000568                ADC_IRQHandler
+                0x08000568                DMA1_Stream7_IRQHandler
+                0x08000568                SPI5_IRQHandler
+                0x08000568                TIM7_IRQHandler
+                0x08000568                CAN2_TX_IRQHandler
+                0x08000568                TIM5_IRQHandler
+                0x08000568                DMA2_Stream7_IRQHandler
+                0x08000568                I2C3_EV_IRQHandler
+                0x08000568                EXTI9_5_IRQHandler
+                0x08000568                RTC_WKUP_IRQHandler
+                0x08000568                LTDC_IRQHandler
+                0x08000568                ETH_WKUP_IRQHandler
+                0x08000568                SPI2_IRQHandler
+                0x08000568                OTG_HS_EP1_IN_IRQHandler
+                0x08000568                MemManage_Handler
+                0x08000568                DMA1_Stream0_IRQHandler
+                0x08000568                CAN1_TX_IRQHandler
+                0x08000568                SVC_Handler
+                0x08000568                EXTI4_IRQHandler
+                0x08000568                ETH_IRQHandler
+                0x08000568                OTG_HS_EP1_OUT_IRQHandler
+                0x08000568                WWDG_IRQHandler
+                0x08000568                SPI6_IRQHandler
+                0x08000568                TIM2_IRQHandler
+                0x08000568                OTG_FS_WKUP_IRQHandler
+                0x08000568                TIM1_TRG_COM_TIM11_IRQHandler
+                0x08000568                OTG_HS_IRQHandler
+                0x08000568                DMA2D_IRQHandler
+                0x08000568                EXTI1_IRQHandler
+                0x08000568                UART7_IRQHandler
+                0x08000568                USART2_IRQHandler
+                0x08000568                I2C2_ER_IRQHandler
+                0x08000568                DMA2_Stream1_IRQHandler
+                0x08000568                CAN1_SCE_IRQHandler
+                0x08000568                FLASH_IRQHandler
+                0x08000568                DMA2_Stream4_IRQHandler
+                0x08000568                BusFault_Handler
+                0x08000568                USART1_IRQHandler
+                0x08000568                OTG_FS_IRQHandler
+                0x08000568                SPI3_IRQHandler
+                0x08000568                DMA1_Stream4_IRQHandler
+                0x08000568                I2C1_ER_IRQHandler
+                0x08000568                FMC_IRQHandler
+                0x08000568                DMA2_Stream6_IRQHandler
+                0x08000568                SAI1_IRQHandler
+                0x08000568                DMA1_Stream3_IRQHandler
+ *fill*         0x0800056a        0x2 
+ .text.__libc_init_array
+                0x0800056c       0x48 /usr/lib/gcc/arm-none-eabi/16.2.0/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(libc_a-init.o)
+                0x0800056c                __libc_init_array
+
+.glue_7         0x080005b4        0x0
+ .glue_7        0x080005b4        0x0 linker stubs
+
+.glue_7t        0x080005b4        0x0
+ .glue_7t       0x080005b4        0x0 linker stubs
+
+.vfp11_veneer   0x080005b4        0x0
+ .vfp11_veneer  0x080005b4        0x0 linker stubs
+
+.v4_bx          0x080005b4        0x0
+ .v4_bx         0x080005b4        0x0 linker stubs
+
+.iplt           0x080005b4        0x0
+ .iplt          0x080005b4        0x0 /tmp/cc0XIMNJ.o
+
+.rel.dyn        0x080005b4        0x0
+ .rel.iplt      0x080005b4        0x0 /tmp/cc0XIMNJ.o
+
+.rodata
+ *(.rodata*)
+
+.data           0x20000000        0x0 load address 0x080005b4
+                0x20000000                        _sdata = .
+ *(.first_data)
+ *(.data SORT_BY_NAME(.data.*))
+                0x20000000                        _edata = .
+                0x080005b4                        _sidata = LOADADDR (.data)
+
+.igot.plt       0x20000000        0x0 load address 0x080005b4
+ .igot.plt      0x20000000        0x0 /tmp/cc0XIMNJ.o
+
+.bss            0x20000000        0x8 load address 0x080005b4
+                0x20000000                        _sbss = .
+ *(.bss SORT_BY_NAME(.bss.*) COMMON)
+ .bss.on.0      0x20000000        0x1 /tmp/cc0XIMNJ.o
+ *fill*         0x20000001        0x3 
+ .bss.s_ticks   0x20000004        0x4 /tmp/cc0XIMNJ.o
+                0x20000004                s_ticks
+                0x20000008                        _ebss = .
+                0x20000008                        . = ALIGN (0x8)
+                0x20000008                        _end = .
+OUTPUT(firmware.elf elf32-littlearm)
+LOAD linker stubs
+
+.debug_info     0x00000000     0x2317
+ .debug_info    0x00000000      0xb2c /tmp/cc0XIMNJ.o
+ .debug_info    0x00000b2c      0x29e /tmp/ccQqxoq7.o
+ .debug_info    0x00000dca      0x59e /tmp/ccZpl5qq.o
+ .debug_info    0x00001368      0x7aa /tmp/cc7MXadU.o
+ .debug_info    0x00001b12      0x6c5 /tmp/cckYL66Q.o
+ .debug_info    0x000021d7       0x30 /tmp/ccXovNbn.o
+ .debug_info    0x00002207      0x110 /usr/lib/gcc/arm-none-eabi/16.2.0/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(libc_a-init.o)
+
+.debug_abbrev   0x00000000      0xa90
+ .debug_abbrev  0x00000000      0x2b5 /tmp/cc0XIMNJ.o
+ .debug_abbrev  0x000002b5       0xfe /tmp/ccQqxoq7.o
+ .debug_abbrev  0x000003b3      0x19e /tmp/ccZpl5qq.o
+ .debug_abbrev  0x00000551      0x1b1 /tmp/cc7MXadU.o
+ .debug_abbrev  0x00000702      0x29b /tmp/cckYL66Q.o
+ .debug_abbrev  0x0000099d       0x24 /tmp/ccXovNbn.o
+ .debug_abbrev  0x000009c1       0xcf /usr/lib/gcc/arm-none-eabi/16.2.0/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(libc_a-init.o)
+
+.debug_loclists
+                0x00000000      0x547
+ .debug_loclists
+                0x00000000       0x92 /tmp/cc0XIMNJ.o
+ .debug_loclists
+                0x00000092       0x51 /tmp/ccQqxoq7.o
+ .debug_loclists
+                0x000000e3       0x8e /tmp/ccZpl5qq.o
+ .debug_loclists
+                0x00000171      0x20c /tmp/cc7MXadU.o
+ .debug_loclists
+                0x0000037d      0x182 /tmp/cckYL66Q.o
+ .debug_loclists
+                0x000004ff       0x48 /usr/lib/gcc/arm-none-eabi/16.2.0/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(libc_a-init.o)
+
+.debug_aranges  0x00000000      0x1d8
+ .debug_aranges
+                0x00000000       0x30 /tmp/cc0XIMNJ.o
+ .debug_aranges
+                0x00000030       0x48 /tmp/ccQqxoq7.o
+ .debug_aranges
+                0x00000078       0x30 /tmp/ccZpl5qq.o
+ .debug_aranges
+                0x000000a8       0x50 /tmp/cc7MXadU.o
+ .debug_aranges
+                0x000000f8       0x98 /tmp/cckYL66Q.o
+ .debug_aranges
+                0x00000190       0x28 /tmp/ccXovNbn.o
+ .debug_aranges
+                0x000001b8       0x20 /usr/lib/gcc/arm-none-eabi/16.2.0/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(libc_a-init.o)
+
+.debug_rnglists
+                0x00000000      0x180
+ .debug_rnglists
+                0x00000000       0x3a /tmp/cc0XIMNJ.o
+ .debug_rnglists
+                0x0000003a       0x31 /tmp/ccQqxoq7.o
+ .debug_rnglists
+                0x0000006b       0x2c /tmp/ccZpl5qq.o
+ .debug_rnglists
+                0x00000097       0x50 /tmp/cc7MXadU.o
+ .debug_rnglists
+                0x000000e7       0x6d /tmp/cckYL66Q.o
+ .debug_rnglists
+                0x00000154       0x19 /tmp/ccXovNbn.o
+ .debug_rnglists
+                0x0000016d       0x13 /usr/lib/gcc/arm-none-eabi/16.2.0/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(libc_a-init.o)
+
+.debug_macro    0x00000000    0x1bdb4
+ .debug_macro   0x00000000      0x20b /tmp/cc0XIMNJ.o
+ .debug_macro   0x0000020b      0xaf0 /tmp/cc0XIMNJ.o
+ .debug_macro   0x00000cfb       0x28 /tmp/cc0XIMNJ.o
+ .debug_macro   0x00000d23       0x22 /tmp/cc0XIMNJ.o
+ .debug_macro   0x00000d45       0x8e /tmp/cc0XIMNJ.o
+ .debug_macro   0x00000dd3       0x51 /tmp/cc0XIMNJ.o
+ .debug_macro   0x00000e24      0x103 /tmp/cc0XIMNJ.o
+ .debug_macro   0x00000f27       0x6a /tmp/cc0XIMNJ.o
+ .debug_macro   0x00000f91      0x1df /tmp/cc0XIMNJ.o
+ .debug_macro   0x00001170       0x1c /tmp/cc0XIMNJ.o
+ .debug_macro   0x0000118c       0x22 /tmp/cc0XIMNJ.o
+ .debug_macro   0x000011ae       0xfb /tmp/cc0XIMNJ.o
+ .debug_macro   0x000012a9     0x1011 /tmp/cc0XIMNJ.o
+ .debug_macro   0x000022ba      0x11f /tmp/cc0XIMNJ.o
+ .debug_macro   0x000023d9    0x17fc0 /tmp/cc0XIMNJ.o
+ .debug_macro   0x0001a399       0x10 /tmp/cc0XIMNJ.o
+ .debug_macro   0x0001a3a9      0x1a5 /tmp/cc0XIMNJ.o
+ .debug_macro   0x0001a54e       0x82 /tmp/cc0XIMNJ.o
+ .debug_macro   0x0001a5d0       0x61 /tmp/cc0XIMNJ.o
+ .debug_macro   0x0001a631       0x2a /tmp/cc0XIMNJ.o
+ .debug_macro   0x0001a65b       0x43 /tmp/cc0XIMNJ.o
+ .debug_macro   0x0001a69e       0x34 /tmp/cc0XIMNJ.o
+ .debug_macro   0x0001a6d2       0x16 /tmp/cc0XIMNJ.o
+ .debug_macro   0x0001a6e8       0x3c /tmp/cc0XIMNJ.o
+ .debug_macro   0x0001a724      0x364 /tmp/cc0XIMNJ.o
+ .debug_macro   0x0001aa88       0x10 /tmp/cc0XIMNJ.o
+ .debug_macro   0x0001aa98       0x16 /tmp/cc0XIMNJ.o
+ .debug_macro   0x0001aaae       0x4a /tmp/cc0XIMNJ.o
+ .debug_macro   0x0001aaf8       0x34 /tmp/cc0XIMNJ.o
+ .debug_macro   0x0001ab2c       0x10 /tmp/cc0XIMNJ.o
+ .debug_macro   0x0001ab3c       0x58 /tmp/cc0XIMNJ.o
+ .debug_macro   0x0001ab94       0x8e /tmp/cc0XIMNJ.o
+ .debug_macro   0x0001ac22       0x1c /tmp/cc0XIMNJ.o
+ .debug_macro   0x0001ac3e      0x17e /tmp/cc0XIMNJ.o
+ .debug_macro   0x0001adbc       0x16 /tmp/cc0XIMNJ.o
+ .debug_macro   0x0001add2       0x16 /tmp/cc0XIMNJ.o
+ .debug_macro   0x0001ade8      0x146 /tmp/cc0XIMNJ.o
+ .debug_macro   0x0001af2e       0x10 /tmp/cc0XIMNJ.o
+ .debug_macro   0x0001af3e      0x460 /tmp/cc0XIMNJ.o
+ .debug_macro   0x0001b39e       0xd2 /tmp/ccQqxoq7.o
+ .debug_macro   0x0001b470       0xe5 /tmp/ccZpl5qq.o
+ .debug_macro   0x0001b555      0x122 /tmp/cc7MXadU.o
+ .debug_macro   0x0001b677      0x22e /tmp/cckYL66Q.o
+ .debug_macro   0x0001b8a5       0x5b /tmp/cckYL66Q.o
+ .debug_macro   0x0001b900       0x94 /tmp/cckYL66Q.o
+ .debug_macro   0x0001b994       0x57 /tmp/cckYL66Q.o
+ .debug_macro   0x0001b9eb       0x10 /tmp/cckYL66Q.o
+ .debug_macro   0x0001b9fb       0x10 /tmp/cckYL66Q.o
+ .debug_macro   0x0001ba0b       0x10 /tmp/cckYL66Q.o
+ .debug_macro   0x0001ba1b       0x10 /tmp/cckYL66Q.o
+ .debug_macro   0x0001ba2b       0x1c /tmp/cckYL66Q.o
+ .debug_macro   0x0001ba47       0x52 /tmp/cckYL66Q.o
+ .debug_macro   0x0001ba99       0x22 /tmp/cckYL66Q.o
+ .debug_macro   0x0001babb       0x10 /tmp/cckYL66Q.o
+ .debug_macro   0x0001bacb       0x52 /tmp/cckYL66Q.o
+ .debug_macro   0x0001bb1d       0xcf /tmp/cckYL66Q.o
+ .debug_macro   0x0001bbec       0x1c /tmp/cckYL66Q.o
+ .debug_macro   0x0001bc08       0x3d /tmp/cckYL66Q.o
+ .debug_macro   0x0001bc45       0x3b /tmp/cckYL66Q.o
+ .debug_macro   0x0001bc80      0x134 /tmp/cckYL66Q.o
+
+.debug_line     0x00000000     0x1440
+ .debug_line    0x00000000      0x3f1 /tmp/cc0XIMNJ.o
+ .debug_line    0x000003f1      0x2c5 /tmp/ccQqxoq7.o
+ .debug_line    0x000006b6      0x357 /tmp/ccZpl5qq.o
+ .debug_line    0x00000a0d      0x3a9 /tmp/cc7MXadU.o
+ .debug_line    0x00000db6      0x4f9 /tmp/cckYL66Q.o
+ .debug_line    0x000012af       0x7a /tmp/ccXovNbn.o
+ .debug_line    0x00001329      0x117 /usr/lib/gcc/arm-none-eabi/16.2.0/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(libc_a-init.o)
+
+.debug_str      0x00000000    0x996b3
+ .debug_str     0x00000000    0x996b3 /tmp/cc0XIMNJ.o
+                              0x984e3 (size before relaxing)
+ .debug_str     0x000996b3        0x0 /tmp/ccQqxoq7.o
+                              0x93089 (size before relaxing)
+ .debug_str     0x000996b3        0x0 /tmp/ccZpl5qq.o
+                              0x93581 (size before relaxing)
+ .debug_str     0x000996b3        0x0 /tmp/cc7MXadU.o
+                              0x9380b (size before relaxing)
+ .debug_str     0x000996b3        0x0 /tmp/cckYL66Q.o
+                              0x97581 (size before relaxing)
+ .debug_str     0x000996b3        0x0 /tmp/ccXovNbn.o
+                                 0x71 (size before relaxing)
+ .debug_str     0x000996b3        0x0 /usr/lib/gcc/arm-none-eabi/16.2.0/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(libc_a-init.o)
+                                0x220 (size before relaxing)
+
+.comment        0x00000000       0x3c
+ .comment       0x00000000       0x3c /tmp/cc0XIMNJ.o
+                                 0x1f (size before relaxing)
+ .comment       0x0000003c        0x0 /tmp/ccQqxoq7.o
+                                 0x1f (size before relaxing)
+ .comment       0x0000003c        0x0 /tmp/ccZpl5qq.o
+                                 0x1f (size before relaxing)
+ .comment       0x0000003c        0x0 /tmp/cc7MXadU.o
+                                 0x1f (size before relaxing)
+ .comment       0x0000003c        0x0 /tmp/cckYL66Q.o
+                                 0x1f (size before relaxing)
+ .comment       0x0000003c        0x0 /usr/lib/gcc/arm-none-eabi/16.2.0/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(libc_a-init.o)
+                                 0x1f (size before relaxing)
+
+.ARM.attributes
+                0x00000000       0x32
+ .ARM.attributes
+                0x00000000       0x34 /tmp/cc0XIMNJ.o
+ .ARM.attributes
+                0x00000034       0x34 /tmp/ccQqxoq7.o
+ .ARM.attributes
+                0x00000068       0x34 /tmp/ccZpl5qq.o
+ .ARM.attributes
+                0x0000009c       0x34 /tmp/cc7MXadU.o
+ .ARM.attributes
+                0x000000d0       0x34 /tmp/cckYL66Q.o
+ .ARM.attributes
+                0x00000104       0x21 /tmp/ccXovNbn.o
+ .ARM.attributes
+                0x00000125       0x34 /usr/lib/gcc/arm-none-eabi/16.2.0/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(libc_a-init.o)
+
+.debug_frame    0x00000000      0x320
+ .debug_frame   0x00000000       0x4c /tmp/cc0XIMNJ.o
+ .debug_frame   0x0000004c       0x70 /tmp/ccQqxoq7.o
+ .debug_frame   0x000000bc       0x58 /tmp/ccZpl5qq.o
+ .debug_frame   0x00000114       0xc8 /tmp/cc7MXadU.o
+ .debug_frame   0x000001dc      0x118 /tmp/cckYL66Q.o
+ .debug_frame   0x000002f4       0x2c /usr/lib/gcc/arm-none-eabi/16.2.0/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libc_nano.a(libc_a-init.o)
+
+.debug_line_str
+                0x00000000       0x57
+ .debug_line_str
+                0x00000000       0x57 /tmp/ccXovNbn.o
