@@ -1,7 +1,10 @@
 #include "spi.h"
 #include "gpio.h"
 #include "st7789.h"
+#include <math.h>
+#include <complex.h>
 
+#define SIZE_OF (((size_of(x)) / size_of(x[0])))
 #define DC_HIGH	GPIOD->BSRR = GPIO_BSRR_BS14
 #define DC_LOW 	GPIOD->BSRR = GPIO_BSRR_BR14
 #define RST_HIGH GPIOD->BSRR = GPIO_BSRR_BS15
@@ -81,7 +84,9 @@ void st7789_init(void){
 	spin(100);
 
 	// Fill Screen with Color
-	st7789_fill_color(COLOR);
+	st7789_fill_color(black);
+	st7789_draw_line(0, 0, 239, 239, blue);
+	//st7789_draw_plasma();
 
 	// TODO 
 	// Write set_address_window
@@ -125,4 +130,64 @@ void st7789_fill_color(uint16_t color){
 	}
 }
 	
+void st7789_draw_pixel(uint16_t x, uint16_t y, uint16_t color){
+	if(x >= ST7789_WIDTH || y >= ST7789_HEIGHT) return;
 
+	// Set Address window
+	st7789_set_address_window(x, y, x, y);
+
+	uint8_t pixel[] = {(uint8_t)(color >> 8), (uint8_t)(color & 0xff)};
+
+	st7789_send_data(pixel, sizeof(pixel));
+}
+
+void st7789_draw_line(int x0, int y0, int x1, int y1, uint16_t color){
+	if(x0 >= ST7789_WIDTH || y0 >= ST7789_HEIGHT || x1 >= ST7789_WIDTH || y1 >= ST7789_HEIGHT || 
+			x0 < 0 || x1 < 0 || y0 < 0 || y1 < 0) return;
+	int dx = x1 - x0;
+	int dy = y1 - y0;
+	int yi = 1;
+	int D = (2 * dy) - dx;
+	int y = y0;
+	
+	if (dy < 0){
+		yi = -1;
+		dy = -dy;
+	}
+
+	for (int i = x0; i < x1; i++){
+		st7789_draw_pixel((uint16_t)i, (uint16_t)y, color);
+		if (D > 0){
+			y = y + yi;
+			D = D + (2 * (dy - dx));
+		} else {
+			D = D + 2 * dy;
+		}
+	}
+}
+
+
+void st7789_draw_plasma(void){
+	// Set Address window
+	st7789_set_address_window(0, 0, ST7789_WIDTH - 1, ST7789_HEIGHT - 1);
+/*	static const uint16_t colors[] = {0x0882, 0x1946, 0x4A92, 0x9D16,
+				0xFFDE, 0xEA28, 0xFB82, 0xFCE1,
+				0xFE62, 0x0DD0, 0x3693, 0x05BA,
+				0x3C1F, 0x633E, 0xAA9E, 0xEA53 };*/
+	// sinf() works with literals but hangs on using loop variables as params
+	// It works with literals because the value is being computed at run time, constant folding
+	// we are trying to compute sins at runtime. May need to use lookup table.
+
+ 	float test = 123123.0f;
+	for (uint16_t i = 0; i < ST7789_HEIGHT; i++){
+		for (volatile uint16_t j = 0; j < ST7789_WIDTH; j++){
+			//uint16_t color = (uint16_t)(32768.0f + (32768.0f * sinf(i / 8.0f)));
+			//uint16_t color = (uint16_t)((i *610U)+ j);
+			//volatile uint16_t color = (uint16_t)(32768.0f + (32768.0f * sinf(60106101.0f / 8.0f)));
+			uint16_t color = (uint16_t)sinf(test);
+			uint8_t pixel[] = {(uint8_t)(color >> 8), (uint8_t)(color & 0xff)};
+			st7789_send_data(pixel, sizeof(pixel));
+		}
+
+	}
+}

@@ -1,4 +1,5 @@
 #include "gpio.h"
+#include "math.h"
 #include "usart.h"
 #include "spi.h"
 #include "st7789.h"
@@ -38,7 +39,7 @@ int main(void) {
 
 	// Initialize SPI
 	spi_init();
-	
+
 	// Initialize ST7789
 	st7789_init();
 

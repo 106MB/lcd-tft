@@ -24,12 +24,50 @@
 #define red 	0xF800
 #define green 	0x07E0
 #define blue 	0x001F
-#define yellow 	0xFFE0
+#define yellow  0xFFE0
 #define cyan 	0x07FF
 #define magenta 0xF81F
 #define gray 	0x8410
 #define orange 	0xFD20
 
+/*
+   @brief
+   Generate Plasma using math functions
+*/
+void st7789_draw_plasma(void);
+
+/*
+   @brief
+   Draw a line from one coordinate to another
+   Using Bresenham's Line algorithm
+
+   @param x0
+   Starting x-coordinate
+   @param y0
+   Starting y-coordinate
+   @param x1
+   Ending x-coordinate
+   @param y1
+   Ending y-coordinate
+*/
+void st7789_draw_line(int x0, int y0, int x1, int y1, uint16_t color);
+
+/* 
+   @brief
+   Draw single pixel at specified location 
+
+   @param x
+   X-coordinate
+
+   @param y
+   Y-coordinate
+
+   @param color
+   Color of pixel
+*/
+
+
+void st7789_draw_pixel(uint16_t x, uint16_t y, uint16_t color);
 /*
    @brief
    Fill screen with one color
