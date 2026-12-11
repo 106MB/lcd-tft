@@ -84,9 +84,8 @@ void st7789_init(void){
 	spin(100);
 
 	// Fill Screen with Color
-	st7789_fill_color(black);
-	st7789_draw_line(0, 0, 239, 239, blue);
-	//st7789_draw_plasma();
+	st7789_fill_color(white);
+	st7789_draw_plasma();
 
 	// TODO 
 	// Write set_address_window
@@ -178,13 +177,12 @@ void st7789_draw_plasma(void){
 	// It works with literals because the value is being computed at run time, constant folding
 	// we are trying to compute sins at runtime. May need to use lookup table.
 
- 	float test = 123123.0f;
 	for (uint16_t i = 0; i < ST7789_HEIGHT; i++){
-		for (volatile uint16_t j = 0; j < ST7789_WIDTH; j++){
-			//uint16_t color = (uint16_t)(32768.0f + (32768.0f * sinf(i / 8.0f)));
-			//uint16_t color = (uint16_t)((i *610U)+ j);
-			//volatile uint16_t color = (uint16_t)(32768.0f + (32768.0f * sinf(60106101.0f / 8.0f)));
-			uint16_t color = (uint16_t)sinf(test);
+		for (uint16_t j = 0; j < ST7789_WIDTH; j++){
+			//uint16_t color = (uint16_t)(32767.5f + (32767.5f * sinf(j / 128.0f)));
+	//uint16_t color = (uint16_t)(32767.5f + (32767.5f * sinf((i + j) / 128.0f)));
+//uint16_t color = (uint16_t)(32767.5f + (32767.5f * sinf((float)sqrt((j - ST7789_WIDTH / 2.0f) * (j - ST7789_WIDTH / 2.0f) + (i - ST7789_HEIGHT / 2.0f) * (i - ST7789_HEIGHT / 2.0f)) / 128.0f)));
+			uint16_t color = (uint16_t)(32767.5f + (32767.5f * sinf(j / 8.0f)) + 32767.5f + (32767.5f * sinf(i / 8.0f))) / 2;
 			uint8_t pixel[] = {(uint8_t)(color >> 8), (uint8_t)(color & 0xff)};
 			st7789_send_data(pixel, sizeof(pixel));
 		}

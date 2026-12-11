@@ -28,11 +28,15 @@ static inline bool timer_expired(uint32_t *t, uint32_t prd, volatile uint32_t no
 
 void SystemInit(void) {
 	SysTick_Config(FREQ / 1000); // 1ms interval
+
+	SCB->CPACR |= ((3UL << 10*2) | (3UL << 11*2)); // Enable FPU
 }
 
 int main(void) {
 	// Clock GPIOB for LED 
 	RCC->AHB1ENR |= RCC_AHB1ENR_GPIOBEN;
+	
+	
 
 	// Set GPIOB_14 to output mode
 	gpio_set_mode(GPIOB, GPIO_MODER_MODER14, GPIO_MODER_MODE14_0);
