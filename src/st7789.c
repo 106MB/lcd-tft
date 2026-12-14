@@ -85,7 +85,7 @@ void st7789_init(void){
 
 	// Fill Screen with Color
 	st7789_fill_color(white);
-	st7789_draw_plasma();
+	//st7789_draw_plasma();
 
 	// TODO 
 	// Write set_address_window
@@ -169,13 +169,6 @@ void st7789_draw_line(int x0, int y0, int x1, int y1, uint16_t color){
 void st7789_draw_plasma(void){
 	// Set Address window
 	st7789_set_address_window(0, 0, ST7789_WIDTH - 1, ST7789_HEIGHT - 1);
-/*	static const uint16_t colors[] = {0x0882, 0x1946, 0x4A92, 0x9D16,
-				0xFFDE, 0xEA28, 0xFB82, 0xFCE1,
-				0xFE62, 0x0DD0, 0x3693, 0x05BA,
-				0x3C1F, 0x633E, 0xAA9E, 0xEA53 };*/
-	// sinf() works with literals but hangs on using loop variables as params
-	// It works with literals because the value is being computed at run time, constant folding
-	// we are trying to compute sins at runtime. May need to use lookup table.
 
 	for (uint16_t i = 0; i < ST7789_HEIGHT; i++){
 		for (uint16_t j = 0; j < ST7789_WIDTH; j++){

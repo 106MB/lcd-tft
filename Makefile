@@ -1,5 +1,5 @@
 CFLAGS  ?=  -W -Wall -Wextra -Werror -Wundef -Wshadow -Wdouble-promotion \
-            -Wformat-truncation -fno-common -Wconversion \
+            -Wformat-truncation -fno-common \
             -g3 -Os -ffunction-sections -fdata-sections \
             -I. -Iinclude -Icmsis_core/CMSIS/Core/Include -Icmsis_f4/Include \
             -mcpu=cortex-m4 -mthumb -mfloat-abi=hard -mfpu=fpv4-sp-d16 $(EXTRA_CFLAGS)
