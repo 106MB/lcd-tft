@@ -11,9 +11,9 @@
 
 #define FREQ 16000000 // System Clock Frequency	
 #define SIZE(x) ((sizeof(x)) / (sizeof(x[0])))
-uint16_t palette[256];
-uint16_t plasma[ST7789_HEIGHT / 2][ST7789_WIDTH / 2];
-uint16_t buffer[ST7789_HEIGHT / 2][ST7789_WIDTH / 2];
+uint8_t palette[256];
+uint8_t plasma[ST7789_HEIGHT][ST7789_WIDTH];
+uint8_t buffer[ST7789_HEIGHT][ST7789_WIDTH];
 
 
 struct ColorHSV {
@@ -24,7 +24,7 @@ struct ColorHSV {
 };
 
 // Convert HSV to RGB
-uint16_t HSVtoRGB(struct ColorHSV *colorHSV) {
+uint8_t HSVtoRGB(struct ColorHSV *colorHSV) {
 	float r, g, b, h, s, v; // this function works with floats between 0 and 1
 	r = 0;
 	g = 0;
@@ -70,10 +70,10 @@ uint16_t HSVtoRGB(struct ColorHSV *colorHSV) {
 	g *= 32.0f;
 
 	// Encode rgb values into 16-bit representation
-	uint16_t color = 0;
-	color |= ((uint16_t) (128.0f + 128.0f * sinf(3.1415f * (float)r / 32.0f))) << 11;
-	color |= ((uint16_t) (128.0f + 128.0f * sinf(3.1415f * (float)g / 64.0f))) << 5;
-	color |= ((uint16_t) (128.0f + 128.0f * sinf(3.1415f * (float)b / 128.0f)));
+	uint8_t color = 0;
+	color |= ((uint8_t) (128.0f + 128.0f * sinf(3.1415f * (float)r / 32.0f))) << 11;
+	color |= ((uint8_t) (128.0f + 128.0f * sinf(3.1415f * (float)g / 64.0f))) << 5;
+	color |= ((uint8_t) (128.0f + 128.0f * sinf(3.1415f * (float)b / 128.0f)));
 	return color;
 
 }
@@ -122,11 +122,11 @@ int main(void) {
 	}
 
 	// generate the plasma once
-	for (uint32_t y = 0; y < ST7789_HEIGHT / 2; y++){
-		for (uint32_t x = 0; x < ST7789_WIDTH / 2; x++){
-			uint16_t color = (uint16_t)((
-					32767.5f + (32767.5f * sinf((float) x / 8.0f))
-					+ 32767.5f + (32767.5f * sinf((float) y / 8.0f))
+	for (uint32_t y = 0; y < ST7789_HEIGHT; y++){
+		for (uint32_t x = 0; x < ST7789_WIDTH; x++){
+			uint8_t color = (uint8_t)((
+					128.0f + (128.0f * sinf((float) x / 32.0f))
+					+ 128.0f + (128.0f * sinf((float) y / 32.0f))
 					) / 2.0f);
 				plasma[y][x] = color;
 		}
@@ -141,12 +141,12 @@ int main(void) {
 			on = !on;
 
 			palette_shift = (uint16_t)(s_ticks / 10U);
-			st7789_set_address_window(0, 0, (ST7789_WIDTH - 1)/2, (ST7789_HEIGHT - 1)/2);
-			for (uint32_t y = 0; y < ST7789_HEIGHT / 2; y++){
-				for (uint32_t x = 0; x < ST7789_WIDTH / 2; x++){
+			st7789_set_address_window(0, 0, (ST7789_WIDTH - 1), (ST7789_HEIGHT - 1));
+			for (uint32_t y = 0; y < ST7789_HEIGHT; y++){
+				for (uint32_t x = 0; x < ST7789_WIDTH; x++){
 					buffer[y][x] = palette[(plasma[y][x] + palette_shift) % 128];
 					
-					uint8_t pixel[] = {(uint8_t)(buffer[y][x] >> 8), (uint8_t)(buffer[y][x] & 0xff)};
+					uint8_t pixel[] = {(uint8_t)(buffer[y][x]), (uint8_t)(buffer[y][x])};
 					st7789_send_data(pixel, sizeof(pixel));
 				}
 			}
