@@ -66,6 +66,9 @@ void spi_init(void) {
 	
 	// 1. Define serial clock baud rate
 	//	Using Default prescaler Core_Freq/2
+	// UPDATE
+	// Raising SystemClockFreq, need to alter prescaler to Freq/4
+	SPI1->CR1 |= SPI_CR1_BR_0;
 
 	// 2. Define SPI mode with CPOL and CPHA
 	//	Using Default SPI Mode 0: CPOL = 0, CPHA = 0
